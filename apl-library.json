@@ -1,20 +1,20 @@
 {
-  "name": "git_filter_repo",
-  "package": "git-filter-repo",
-  "version": "1.0.0",
-  "title": "مكتبة git_filter_repo — مكتبة git_filter_repo للغة APL للغة APL",
-  "description": "مكتبة git_filter_repo للغة APL. كلمات عربية للغة APL تلف حزمة git_filter_repo.",
-  "entry": "git_filter_repo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "git-filter-repo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "git_filter_repo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-git_filter_repo"
+ "name": "git_filter_repo",
+ "package": "git-filter-repo",
+ "version": "1.0.0",
+ "title": "مكتبة git_filter_repo للغة APL",
+ "description": "مكتبة git_filter_repo للغة APL. كلمات عربية للغة APL تلف حزمة git_filter_repo.",
+ "entry": "git_filter_repo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "git-filter-repo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "git_filter_repo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-git_filter_repo"
 }
